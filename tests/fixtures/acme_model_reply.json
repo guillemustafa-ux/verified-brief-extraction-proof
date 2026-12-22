@@ -1,0 +1,28 @@
+{
+  "_note": "Scripted reply of the fake model for the two Acme Refill pages. 'truth' is the answer key (is the claim true on the pages?) and is not part of the model's output.",
+  "truth": [true, true, true, true, true, false, false],
+  "reply": {
+    "facts": [
+      {"field": "sells", "claim": "Plastic-free, refillable cleaning products for the home",
+       "sentence_id": 1,
+       "quote": "Acme Refill makes plastic-free, refillable cleaning products for the home."},
+      {"field": "sells_to", "claim": "Independent grocery stores and zero-waste shops",
+       "sentence_id": 6,
+       "quote": "We sell to independent grocers and zero-waste stores that carry our refill stations."},
+      {"field": "sells_to", "claim": "Ships to customers across the United States",
+       "quote": "“Our concentrates ship in recyclable pouches to customers across the United States”"},
+      {"field": "notable", "claim": "Hiring a head of retail partnerships",
+       "sentence_id": 10,
+       "quote": "We are hiring a head of retail partnerships to grow our wholesale program."},
+      {"field": "notable", "claim": "Launched laundry sheets in October 2026",
+       "sentence_id": 7,
+       "quote": "New: our laundry sheets launched in October 2026"},
+      {"field": "notable", "claim": "Raised a $5M seed round in 2025",
+       "sentence_id": 12,
+       "quote": "Acme Refill raised a $5 million seed round in 2025 to expand nationally."},
+      {"field": "notable", "claim": "Sold in more than 3,000 stores across Europe",
+       "sentence_id": 9,
+       "quote": "Today our products are sold in more than 300 stores."}
+    ]
+  }
+}
