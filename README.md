@@ -109,6 +109,10 @@ accuracy on real websites.
   the first sentence that contains it.
 - **A block page served with HTTP 200** is treated as a short page: it goes to the model, and the
   company counts as `ok` with zero facts.
+- **No SSRF guard in `fetch_page()`.** It follows redirects and does not block private, loopback
+  or link-local addresses, so a site could send it to an internal address. Before running it on
+  URLs you do not control: allow only http and https, resolve the host and reject private ranges
+  on every redirect hop, and keep the browser behind an egress filter.
 - **The thresholds** (0.85, 0.60, 60 words) were set on these fixtures, not tuned on real data.
 - **Sentence splitting** reads leaf blocks only. Text placed directly inside a `div` that also
   holds paragraphs is skipped.
